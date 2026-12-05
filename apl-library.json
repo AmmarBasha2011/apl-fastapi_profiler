@@ -1,0 +1,20 @@
+{
+  "name": "fastapi_profiler",
+  "package": "fastapi-profiler",
+  "version": "1.0.0",
+  "title": "مكتبة fastapi_profiler — مكتبة fastapi_profiler للغة APL للغة APL",
+  "description": "مكتبة fastapi_profiler للغة APL. كلمات عربية للغة APL تلف حزمة fastapi_profiler.",
+  "entry": "fastapi_profiler_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fastapi-profiler"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fastapi_profiler"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fastapi_profiler"
+}
